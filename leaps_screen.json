@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "generated_at": "2026-12-04T01:36:22.628239+00:00",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-05T08:09:01.096711+00:00",
+  "as_of": "2026-12-04",
   "quotes_as_of": null,
   "source": "Cboe delayed quotes (cdn.cboe.com); prices are bid/ask midpoints",
   "universe": "Top 300 of the Vance value ranking",
