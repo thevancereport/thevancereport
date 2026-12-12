@@ -1,42 +1,41 @@
 {
   "_about": "The day's note and the video of it. index.html reads this. Written by the screen run; ranks are from the file the note was written from, never today's. Set orientation to 'vertical' only when the upload really is a 9:16 cut.",
-  "date": "2026-12-04",
-  "published": "2026-12-05",
-  "page": "top-five-2026-12-04.html",
-  "universe": 1114,
-  "blurb": "Sandisk is first with a score of 84.1, as it was the session before. The same five names as the session before. What the screen likes in each of the five, and what it doesn't.",
-  "video_id": "yOch1dZcrfo",
+  "date": "2026-12-11",
+  "published": "2026-12-12",
+  "page": "top-five-2026-12-11.html",
+  "universe": 1108,
+  "blurb": "Sandisk is first with a score of 84.2, as it was the session before. The same five names as the session before. What the screen likes in each of the five, and what it doesn't.",
+  "video_id": null,
   "names": [
     {
       "symbol": "SNDK",
       "rank": 1,
-      "score": 84.08,
-      "price": 102.5
-    },
-    {
-      "symbol": "NRDS",
-      "rank": 2,
-      "score": 80.85,
-      "price": 7.86
-    },
-    {
-      "symbol": "CRCT",
-      "rank": 3,
-      "score": 80.65,
-      "price": 9.32
+      "score": 84.18,
+      "price": 85.59
     },
     {
       "symbol": "YELP",
-      "rank": 4,
-      "score": 80.57,
-      "price": 19.33
+      "rank": 2,
+      "score": 80.94,
+      "price": 18.98
+    },
+    {
+      "symbol": "NRDS",
+      "rank": 3,
+      "score": 80.41,
+      "price": 7.7
     },
     {
       "symbol": "GNTX",
-      "rank": 5,
+      "rank": 4,
       "score": 80.2,
-      "price": 20.49
+      "price": 20.06
+    },
+    {
+      "symbol": "CRCT",
+      "rank": 5,
+      "score": 79.82,
+      "price": 9.37
     }
-  ],
-  "duration": "3:48"
+  ]
 }
